@@ -7,6 +7,9 @@ class Solution {
             if(target==nums[middle]){
                 return middle;
             }
+
+	    //Comment in the middle
+	    
             else if(target<nums[middle]){
             
                 high =middle -1;
